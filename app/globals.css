@@ -291,9 +291,6 @@ h3 {
   color: var(--muted);
 }
 
-#experts .section-description {
-  white-space: nowrap;
-}
 
 .text-stack {
   display: grid;
