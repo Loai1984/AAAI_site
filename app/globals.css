@@ -161,12 +161,14 @@ h3 {
 
 .hero-copy h1 {
   font-size: clamp(1.7rem, 4.8vw, 4.1rem);
-  line-height: 1.18;
+  line-height: 1.28;
   margin-bottom: 0;
   color: var(--text);
-  max-width: none;
+  max-width: 100%;
   white-space: normal;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-break: normal;
+  text-wrap: balance;
 }
 
 .hero-support {
@@ -562,6 +564,18 @@ h3 {
 
   .hero-inline-logo {
     width: min(220px, 56vw);
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(1.55rem, 7vw, 2.35rem);
+    line-height: 1.38;
+    max-width: 12ch;
+    margin-inline: auto;
+  }
+
+  .hero-support {
+    font-size: 1.05rem;
+    line-height: 1.75;
   }
 
   .contact-card {
