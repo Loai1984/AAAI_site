@@ -289,6 +289,10 @@ h3 {
 
 .section-description {
   color: var(--muted);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  max-width: 100%;
 }
 
 
