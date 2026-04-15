@@ -116,7 +116,6 @@ h3 {
 .highlight-card,
 .feature-card,
 .detail-card,
-.expert-card,
 .leader-card,
 .contact-card,
 .section {
@@ -426,20 +425,8 @@ h3 {
   margin-top: 24px;
 }
 
-.experts-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 24px;
-}
-
 .leader-card {
   padding: 26px;
-}
-
-.expert-card {
-  padding: 24px;
-  background: linear-gradient(to bottom, #fffdf8 0%, #f8f2e6 100%);
 }
 
 .leader-card h3 {
@@ -447,24 +434,9 @@ h3 {
   line-height: 1.5;
 }
 
-.expert-card h3 {
-  font-size: 1.18rem;
-  line-height: 1.55;
-  margin-bottom: 10px;
-}
-
 .leader-card span {
   display: block;
   color: var(--muted);
-}
-
-.expert-card p,
-.section-note {
-  color: var(--muted);
-}
-
-.section-note {
-  margin-top: 20px;
 }
 
 .contact-card {
@@ -544,14 +516,12 @@ h3 {
   .contact-card,
   .leader-card,
   .feature-card,
-  .expert-card,
   .detail-card {
     padding: 22px;
   }
 
   .feature-grid,
   .work-secondary-grid,
-  .experts-grid,
   .audience-grid,
   .leaders-grid {
     grid-template-columns: 1fr;

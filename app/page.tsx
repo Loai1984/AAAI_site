@@ -6,9 +6,6 @@ import {
   associationDefinition,
   audiences,
   englishName,
-  experts,
-  expertsIntro,
-  expertsNote,
   goals,
   heroBody,
   heroTitle,
@@ -39,7 +36,6 @@ const navigation = [
   { href: "#goals", label: "الأهداف" },
   { href: "#work", label: "مجالات العمل" },
   { href: "#leadership", label: "القيادة" },
-  { href: "#experts", label: "الخبراء" },
   { href: "#contact", label: "تواصل معنا" },
 ];
 
@@ -225,22 +221,6 @@ export default function Home() {
             </article>
           ))}
         </div>
-      </SectionBlock>
-
-      <SectionBlock
-        id="experts"
-        title="نخبة الخبراء والأكاديميين"
-        description={expertsIntro}
-      >
-        <div className="experts-grid">
-          {experts.map((expert) => (
-            <article key={expert.name} className="expert-card">
-              <h3>{expert.name}</h3>
-              <p>{expert.role}</p>
-            </article>
-          ))}
-        </div>
-        <p className="section-note">{expertsNote}</p>
       </SectionBlock>
 
       <SectionBlock
